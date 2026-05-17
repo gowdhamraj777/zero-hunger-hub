@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="150" viewBox="0 0 300 150">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f43f5e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e11d48;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <style>
+    .t1 { font: bold 42px Inter, sans-serif; fill: #0f172a; }
+    .t2 { font: bold 42px Inter, sans-serif; fill: #0f172a; }
+    .t3 { font: bold 42px Inter, sans-serif; fill: #0f172a; }
+    .line { stroke: #22c55e; stroke-width: 8; stroke-linecap: round; }
+  </style>
+  
+  <text x="10" y="50" class="t1">ZERO</text>
+  <text x="10" y="95" class="t2">HUNGER</text>
+  <text x="10" y="140" class="t3">HUB</text>
+  
+  <line x1="8" y1="85" x2="210" y2="85" class="line" />
+  
+  <path d="M220 30 Q240 10 260 30 L270 50 Q280 70 260 90 L240 90 Q220 70 230 50 Z" fill="#f87171" transform="translate(15, -10)" />
+  <path d="M225 65 L275 65 Q275 105 250 105 Q225 105 225 65" fill="#334155" />
+</svg>
